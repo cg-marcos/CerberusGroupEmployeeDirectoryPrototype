@@ -1,0 +1,64 @@
+:root {
+    /* Background */
+    --bg-dark: hsl(0, 0%, 100%);
+    --bg: hsl(0, 0%, 15%);
+    --bg-light: hsl(0, 0%, 20%);
+
+    --text: hsl(0, 0%, 95%);
+    --text-muted: hsl(0, 0%, 70%);
+
+    --border: hsl(0, 0%, 30%);
+    /* --gradient: linear-gradient(0 deg, var(var(--bg) 95%, var(--bg-light))); */
+    --gradient: linear-gradient(0 deg, hsl(0, 0%, 5%), var(--bg-light));
+
+    /* Brand Colours */
+    --brand-wr-primary: hsl(355, 60%, 50%);
+    --brand-wr-secondary: white;
+
+    --brand-ct-primary: hsl(240, 33%, 30%);
+    --brand-ct-secondary: white;
+
+}
+
+body {
+   background-color: var(--bg);
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+p {
+    margin: 0;
+}
+
+h1, p {
+    color: var(--text);
+}
+
+.card-container-grid {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:1.5rem;
+    align-items: start;
+}
+
+.contact-card {
+    background: var(--gradient);
+    border: solid 2px white;
+    border-radius: 8px;
+    padding: 0.5rem;
+}
+
+.contact-card > p {
+    /* text-align: center; */
+}
+
+.staff-company-token-wr {
+    background-color: var(--brand-wr-primary);
+    color: var(--brand-wr-secondary);
+    border-radius: 4px;
+    padding: 0.1em 0.4em;
+    display: inline-block;
+    font-size: 0.9rem;
+}
